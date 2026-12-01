@@ -3,11 +3,11 @@
 # See https://mise-versions.jdx.dev for what is officially available
 # Everything else is just declared as a reference to keep track of it.
 [tools]
-	betterleaks = { version = "1.10.0", platforms = { linux-arm64 = { checksum = "sha256:3d7585cbe4f947aef6e31662f65beb5b43b104381a691b6b81b157ebfbb0c02d" }, linux-x64 = { checksum = "sha256:9d9ad503cd5d80d18a939352266c3fcca52f10da9b83cd5cfe646989b13940fe" } } }
+	betterleaks = { version = "1.10.1", platforms = { linux-arm64 = { checksum = "sha256:62a63199f9f61a6b5e5a6f58f048493db20fbc8c770014f4d903a4d97886e1bf" }, linux-x64 = { checksum = "sha256:c174b42d7aa60caf58c0c3e555c0e4bed01fe6b0d99a412bce777b5af4ce913e" } } }
 	editorconfig-checker = { version = "4.0.2", platforms = { linux-arm64 = { checksum = "sha256:abad76da8c9950fdc2a314bcd66969172aa823e9c595fa7e3a389a91e34d025e" }, linux-x64 = { checksum = "sha256:44efaef3ed14c6ab52eb87481d78e5e5c204796dccf26e2f4598a61ba17f8003" } } }
 	lychee = { version = "0.24.2" }
-	markdownlint-cli2 = { version = "0.24.1" }
+	markdownlint-cli2 = { version = "0.24.2" }
 	shellcheck = { version = "0.11.0" }
 	shfmt = { version = "3.14.1" }
-	tombi = { version = "1.11.2", platforms = { linux-arm64 = { checksum = "sha256:14122e634113d2d9b1210b3f01d5139289575494a2d585824e1e51e116a58d96" }, linux-x64 = { checksum = "sha256:8bb862497e99b415310ede463ee6cf997845368d3e6d4edac4dd33b07084beb3" } } }
+	tombi = { version = "1.11.3", platforms = { linux-arm64 = { checksum = "sha256:083614471a69e15f147ba68c96fe1e3ea02e8efe38d6bcdb4606b5a37ab8758a" }, linux-x64 = { checksum = "sha256:36672279d05f093455f01fa5a2799a8cc2162a9195cbbb23f0f8d1107d0de497" } } }
 	yamllint = { version = "1.38.0" }
