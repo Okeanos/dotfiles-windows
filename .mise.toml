@@ -4,10 +4,10 @@
 # Everything else is just declared as a reference to keep track of it.
 [tools]
 	betterleaks = { version = "1.10.1", platforms = { linux-arm64 = { checksum = "sha256:62a63199f9f61a6b5e5a6f58f048493db20fbc8c770014f4d903a4d97886e1bf" }, linux-x64 = { checksum = "sha256:c174b42d7aa60caf58c0c3e555c0e4bed01fe6b0d99a412bce777b5af4ce913e" } } }
-	editorconfig-checker = { version = "4.0.2", platforms = { linux-arm64 = { checksum = "sha256:abad76da8c9950fdc2a314bcd66969172aa823e9c595fa7e3a389a91e34d025e" }, linux-x64 = { checksum = "sha256:44efaef3ed14c6ab52eb87481d78e5e5c204796dccf26e2f4598a61ba17f8003" } } }
+	editorconfig-checker = { version = "4.1.0", platforms = { linux-arm64 = { checksum = "sha256:ed84e86445d4880cc6098626b70c70e74348a9ce6831842fdc56f0cf16cd28e9" }, linux-x64 = { checksum = "sha256:2f83e123eaa339172d06548ed726a969d774965b4ddc76cad314959080c2337e" } } }
 	lychee = { version = "0.24.2" }
-	markdownlint-cli2 = { version = "0.24.2" }
+	markdownlint-cli2 = { version = "0.25.0" }
 	shellcheck = { version = "0.12.0" }
 	shfmt = { version = "3.15.0" }
-	tombi = { version = "1.12.0", platforms = { linux-arm64 = { checksum = "sha256:cddbe3a4cf0ca32e1ad92041d5db28f27feb4403c784aca53e25bae5245179b3" }, linux-x64 = { checksum = "sha256:54dc0e8041b5e0cf4e8ad51687789a88c251cc478f299899bf0d2a2a7dc9b474" } } }
+	tombi = { version = "1.12.1", platforms = { linux-arm64 = { checksum = "sha256:44cb07157f8638423b6c3f78f5f7c99286cbc2ff7c70d0de12f68039c4a63d61" }, linux-x64 = { checksum = "sha256:d7b4d8e8934e28fce9675e6bab8208c0f640867c1fffc32f611da0203c6b3f3c" } } }
 	yamllint = { version = "1.38.0" }
