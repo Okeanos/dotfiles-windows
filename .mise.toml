@@ -3,7 +3,7 @@
 # See https://mise-versions.jdx.dev for what is officially available
 # Everything else is just declared as a reference to keep track of it.
 [tools]
-	betterleaks = { version = "1.10.1", platforms = { linux-arm64 = { checksum = "sha256:62a63199f9f61a6b5e5a6f58f048493db20fbc8c770014f4d903a4d97886e1bf" }, linux-x64 = { checksum = "sha256:c174b42d7aa60caf58c0c3e555c0e4bed01fe6b0d99a412bce777b5af4ce913e" } } }
+	betterleaks = { version = "2.0.3", platforms = { linux-arm64 = { checksum = "sha256:8790663ed57553f56aa8b750773c745fc900a5bf88055a224317fea37f096927" }, linux-x64 = { checksum = "sha256:08300905d9c526a19712779ba05084a734ed9fdcc633da72a8ec4a708a6ba2ac" } } }
 	editorconfig-checker = { version = "4.1.0", platforms = { linux-arm64 = { checksum = "sha256:ed84e86445d4880cc6098626b70c70e74348a9ce6831842fdc56f0cf16cd28e9" }, linux-x64 = { checksum = "sha256:2f83e123eaa339172d06548ed726a969d774965b4ddc76cad314959080c2337e" } } }
 	lychee = { version = "0.24.2" }
 	markdownlint-cli2 = { version = "0.25.0" }
